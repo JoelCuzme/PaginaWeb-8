@@ -1,0 +1,35 @@
+/* Estilo para la marca */
+.navbar-brand {
+    letter-spacing: 2px;
+    font-size: 1.5rem;
+}
+
+/* Efecto hover en productos */
+.table-hover tbody tr:hover {
+    background-color: #e8f5e9 !important; /* Verde muy suave */
+    cursor: pointer;
+}
+
+/* Personalización del botón principal */
+#btnAlerta {
+    border-radius: 30px;
+    transition: 0.3s;
+    border: 2px solid #ffc107;
+}
+
+#btnAlerta:hover {
+    background-color: #ffca2c;
+    transform: scale(1.05);
+}
+
+/* Ajuste de imágenes del carrusel */
+.carousel-item img {
+    height: 450px;
+    object-fit: cover;
+}
+
+/* Estilo para los títulos de sección */
+h3 {
+    color: #2e7d32; /* Verde bosque */
+    font-weight: bold;
+}
